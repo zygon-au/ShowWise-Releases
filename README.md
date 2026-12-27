@@ -15,7 +15,9 @@ This build is locally signed and has not been notarized by Apple. macOS may bloc
 
 ## Updates and privacy
 
-Starting with 1.16.0, opening the Mac window checks GitHub for a newer stable release. You can also use **ShowWise → Check for Updates…**. Downloading is optional. ShowWise verifies the ZIP before saving it. Installation is manual.
+Starting with 1.16.0, opening the Mac window checks GitHub for a newer stable release. You can also use **ShowWise → Check for Updates…**. Versions up to and including 1.16.1 need one manual replacement using the steps above.
+
+From 1.17.0, save any edits and choose **Install & Relaunch**. ShowWise verifies the ZIP’s checksum and digital signature, pauses its services and reopens the updated app. If macOS blocks installation, use **Save ZIP…** and follow the manual steps above. The app uses the `.sig` file automatically.
 
 GitHub receives the update request and your network address. The update check does not send shows, history, credentials, or machine identity. No GitHub account is needed for public downloads.
 
